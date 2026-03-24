@@ -1,0 +1,8 @@
+name: sdtd
+
+description: A new Flutter project.
+
+dependencies:
+  image_picker: ^latest_version
+  sqflite: ^latest_version
+  path_provider: ^latest_version
